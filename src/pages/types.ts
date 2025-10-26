@@ -1,0 +1,1 @@
+// This file is now empty as type definitions have been moved.
